@@ -146,6 +146,8 @@ This repository includes:
 <h4>Packager-Deployment</h4>
 
 - Microsoft Visual Studio 2022 Installer Projects
+
+- BLKEXPORT comes with its own Windows Installer (.MSI) and bootstrapper (setup.exe) which allow the software to be installed on any x-64-bit Computer. The software can also be removed cleanly from the Programs and Features in the Control Panel. 
 --- 
 
 [Back to top](#enterprise-project)

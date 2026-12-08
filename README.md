@@ -147,11 +147,7 @@ This repository includes:
 
 - Microsoft Visual Studio 2022 Installer Projects
 
-- 
-![GitHub Stars](https://img.shields.io/github/stars/egandavidpatrick-del/saubon-synogen?style=social)
-![GitHub Issues](https://img.shields.io/github/issues/egandavidpatrick-del/saubon-synogen)
-![License](https://img.shields.io/github/license/egandavidpatrick-del/saubon-synogen)
-![Last Commit](https://img.shields.io/github/last-commit/egandavidpatrick-del/saubon-synogen)
+- BLKEXPORT includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
 
 ## Auto Document Issue Register Updater User Guide
 * [01. Auto Document Issue Register Updater User Guide](guide/user-guide/AUTO%20DOCUMENT%20ISSUE%20REGISTER%20UPDATER%20USER%20GUIDE%20VERSION%201.0.pdf)

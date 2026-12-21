@@ -74,7 +74,7 @@ Generating a BOM from CAD drawings is typically still a manual process — the d
 
 ## 🏗 Software Design Philosophy
 
-> **No AI. No fluff. Just engineering.**
+> **No AI. No ML No Internet No fluff. Just engineering.**
 
 BLKEXPORT is built like the structures I trust — with reinforced concrete and steel. What that means for your company's workflow:
 

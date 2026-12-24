@@ -37,6 +37,13 @@ The user can then export two distinct CSV outputs:
 
 <b>2. Export BOM to CSV</b> – Consolidated Bill of Materials.
 
+### Known Limits & Caveats
+
+- **Supported DXF Formats:** AutoCAD 2000 through AutoCAD 2018, inclusive (ASCII and Binary). Native `.dwg` files must be converted to DXF first.
+- **Dynamic & Smart Blocks:** Not supported as named blocks in v1.0. AutoCAD converts modified dynamic blocks into anonymous blocks (`*U###`), which appear under the **Anonymous Blocks** tab rather than under their original block names (see Section 33 of the User Guide).
+- **External References (Xrefs):** Block references inside Xrefs are not counted as independent top-level blocks in the host drawing (see Section 32 of the User Guide).
+
+
 ### Repository Scope
 > As BLKEXPORT was developed as a bespoke production development, its source code remains private. This repository therefore provides the supporting materials for the solution, including architecture overview, user guide, demo video and application screenshots.
 

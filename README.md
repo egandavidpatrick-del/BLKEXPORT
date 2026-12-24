@@ -126,7 +126,7 @@ This repository includes:
 <a id="key-features"></a>
 ## ✨Key Features
 
-- DXF Import: Loads AutoCAD 2000–2018 DXF (ASCII or Binary)" via File > Open DXF (Ctrl+O)
+- DXF Import: Loads AutoCAD 2000–2018 DXF (ASCII or Binary) via File > Open DXF (Ctrl+O)
 - Automated Block Inventory: Parses and counts all block insertions - e.g. 10,009 blocks from BLKEXPORT.dxf
 - Block Categorisation: Automatically splits blocks into 3 filtered tabs - Anonymous Blocks, Non-Attributed Blocks, and Attributed Blocks
 - Detailed Data Grid: Displays Handle, Insertion Coordinate, Drawing Space, Layout Name, Block Name, and Attribute Value for every insertion

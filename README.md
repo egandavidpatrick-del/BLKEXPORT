@@ -69,7 +69,7 @@ Generating a BOM from CAD drawings is typically still a manual process — the d
 | 💡 [Solution](#solution) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 🏗️ [BLKEXPORT Architecture](#enola-architecture) | 🚦 [Project Status](#project-status) |
 | 👥 [Who Is It For](#who-is-it-for) | 📦 [Contents](#repository-contents) | 🛠️ [Tech Stack](#tech-stack) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#documentation) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | |
-| | | 🛠️ [Setup & Removal](#setup--removal) | |
+| | | 🛠️ [Setup & Removal](#setup) | |
 | | | 🔒 [Known Limits & Caveats](#known-limits) | |
 
 
@@ -164,6 +164,17 @@ This repository includes:
 
 - BLKEXPORT includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
 --- 
+[Back to top](#enterprise-project)
+<a id="setup"></a>
+## 🛠 Setup & Removal
+
+* **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\BLKEXPORT\` folder, and enable access for all users.
+* **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
+
+[Back to top](#-table-of-contents)
+
+
+
 
 [Back to top](#enterprise-project)
 <a id="enola-architecture"></a>

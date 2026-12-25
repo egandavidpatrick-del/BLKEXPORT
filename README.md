@@ -138,9 +138,9 @@ This repository includes:
 <a id="Known-Limits"></a>
 ## 🔒 Known Limits & Caveats
 
-* **DXF Formats Only:** Supports AutoCAD 2000–2018 ASCII and Binary DXF files; convert `.dwg` drawings to DXF first [source: 35, 0.1.93].
+* **DXF Formats Only:** Supports AutoCAD 2000–2018 ASCII and Binary DXF files; convert `.dwg` drawings to DXF first.
 * **Tested Upper Bounds:** Validated up to 100,000 blocks per DXF (~1.8 GB RAM, ~2.5 min load time), with 255-character attribute limits and UI freeze during heavy loads.
-* **Dynamic & Smart Blocks:** Not supported as named blocks in v1.0; AutoCAD converts modified instances into `*U###` anonymous blocks [source: 35, 50, 0.1.93].
+* **Dynamic & Smart Blocks:** Not supported as named blocks in v1.0; AutoCAD converts modified instances into `*U###` anonymous blocks.
 * **External References & Paper Space:** Blocks inside Xrefs are skipped [source: 50, 0.1.93], while paper-space legends or title blocks are counted and can inflate BOM totals if left in.
 
 ---

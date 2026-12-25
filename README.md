@@ -65,7 +65,7 @@ Generating a BOM from CAD drawings is typically still a manual process — the d
 
 | 📖 Overview | 📚 Resources | 🛠️ Technical | 📈 About |
 |:-----------:|:------------:|:------------:|:----------:|
-| 🌐 [Platform Overview](#platform-overview) | 🔴 [Live Demo](#live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#-results) |
+| 🌐 [Platform Overview](#platform-overview) | 🔴 [Live Demo](#live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#results) |
 | 💡 [Solution](#solution) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 🏗️ [BLKEXPORT Architecture](#enola-architecture) | 🚦 [Project Status](#project-status) |
 | 👥 [Who Is It For](#who-is-it-for) | 📦 [Contents](#repository-contents) | 🛠️ [Tech Stack](#tech-stack) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#documentation) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | |

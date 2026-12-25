@@ -171,11 +171,6 @@ This repository includes:
 * **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\BLKEXPORT\` folder, and enable access for all users.
 * **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
 
-[Back to top](#-table-of-contents)
-
-
-
-
 [Back to top](#enterprise-project)
 <a id="enola-architecture"></a>
 ## 🏗️ BLKEXPORT (Case Study – Custom Utility Application) Architecture 

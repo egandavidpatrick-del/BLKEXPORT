@@ -301,14 +301,12 @@ BLKEXPORT: Two standardised outputs - Full Block Schedule (CSV) for detailed che
 ---
 [Back to top](#enterprise-project)
 <a id="operational-infrastructure"></a>
-## ⚙️ Operational Infrastructure
+## ⚙️ System Prerequisites & Hardware
 
-**Development and Test Environment**
-
-- Developed and tested on Windows 11 Pro x64-bit computer.
-
-**Software Requirements**
-- Computer Aided Design CAD Application required to generate AutoCAD 2018 (Binary ASCII) DXF file. Ideally AutoCAD to AutoCAD workflow.
+To run the utility smoothly, the host workstation needs:
+* **OS & CAD Workflow:** 64-bit Windows 11 Pro and a CAD application (such as AutoCAD or progeCAD) capable of exporting `.dwg` drawings to AutoCAD 2000–2018 DXF format (ASCII or Binary).
+* **Hardware:** At least 8 GB of memory (16 GB+ recommended for large drawings approaching 100,000 blocks), 50 MB of disk space, and a 1440×900 display.
+* **Storage:** Network drives are supported, though a local SSD is recommended for DXF files over 10 MB.
 
 ---
 [Back to top](#enterprise-project)

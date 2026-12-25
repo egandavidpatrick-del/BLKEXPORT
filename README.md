@@ -216,17 +216,17 @@ Handle | Insertion Coordinate (X,Y,Z) | Drawing Space (Model/Paper) | Layout Nam
 <h3>BLKEXPORT - File Menu & Help Menu Options</h3>
 
 <p align="left">
-  <img src="./images/image2.png" width="49%" alt="BLKEXPORT - File Menu Options">
-  <img src="./images/image3.png" width="49%" alt="BLKEXPORT - Help Menu Options">
+  <img src="./images/image2.png" width="49%" alt="File Menu Options">
+  <img src="./images/image3.png" width="49%" alt="Help Menu Options">
 </p>
 <h3>BLKEXPORT - About Dialog & Interactive Tooltip help</h3>
 <p align="left">
-  <img src="./images/image4.png" width="49%" alt="BLKEXPORT - File Menu Options">
-  <img src="./images/image5.png" width="49%" alt="BLKEXPORT - Help Menu Options">
+  <img src="./images/image4.png" width="49%" alt="About Dialog">
+  <img src="./images/image5.png" width="49%" alt="Interactive Tooltip help">
 </p>
 <h3>BLKEXPORT - Only One Instance of BLKEXPORT allowed to operate</h3>
 <p align="left">
-<img src="/images/image6.png" width="99%" alt="BLKEXPORT - One Instance ">
+<img src="/images/image6.png" width="99%" alt="One Instance ">
 </p>
 
 💡 **Tip:** Click the image for the full-size version.
